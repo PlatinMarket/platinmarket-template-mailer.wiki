@@ -71,3 +71,13 @@ FileService üzerinden belirtilen dosyayının içeriğini alıp **render işlem
 // çıktı
 <div class="pm_logo"><img src="cid:logo_jpg" /></div>
 ```
+
+### user_variable
+Belirtilen key değerine göre tanımlı kullanıcı parametresini döner.
+```
+// girdi
+{{user_variable 'dahili'}}
+
+// çıktı
+122
+```
